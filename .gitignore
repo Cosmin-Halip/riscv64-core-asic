@@ -1,0 +1,32 @@
+# LibreLane / OpenROAD generated data
+runs/
+build/
+work/
+
+# Physical design databases
+*.odb
+*.def
+*.lef
+*.spef
+*.sdf
+*.gds
+*.gdsii
+
+# FPGA/generated files
+*.bit
+*.dcp
+*.xpr
+*.jou
+*.str
+
+# Simulation
+*.vcd
+*.fst
+*.wlf
+
+# Logs / temporary files
+*.log
+*.tmp
+*~
+.DS_Store
+__pycache__/

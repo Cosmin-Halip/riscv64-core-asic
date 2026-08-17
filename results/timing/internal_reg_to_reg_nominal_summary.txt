@@ -1,0 +1,32 @@
+RISC_V_TOP - Post-Route Internal Register-to-Register Timing Summary
+
+Corner:
+  nom_tt_025C_1v80
+
+Clock target:
+  60.00 ns
+
+Worst reported internal register-to-register path:
+  Startpoint: _23048_ (rising-edge flip-flop)
+  Endpoint:   _23686_ (rising-edge flip-flop)
+  Path type:  max / setup
+
+Timing:
+  Launch clock network delay:   ~1.52 ns
+  Data arrival time:            ~21.23 ns
+  Data required time:           ~61.11 ns
+  Setup slack:                  ~+39.88 ns (MET)
+
+Estimated nominal internal period:
+  ~20.1 ns
+
+Estimated nominal internal frequency:
+  ~49.7 MHz
+
+Notes:
+  - This is an internal register-to-register characterization.
+  - It was extracted interactively from the final post-route OpenROAD database.
+  - It is NOT a guaranteed worst-case Fmax.
+  - The global worst setup path is I/O-to-I/O and is affected by LibreLane's
+    generic fallback input/output delay constraints.
+  - Slow-corner setup and electrical violations remain in the final design.

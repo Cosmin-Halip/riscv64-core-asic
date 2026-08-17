@@ -1,0 +1,25 @@
+{
+    "DESIGN_NAME": "RISC_V_TOP",
+    "VERILOG_FILES": [
+        "dir::../rtl/RISC_V_TOP.v",
+        "dir::../rtl/ALU.v",
+        "dir::../rtl/ALU_Control.v",
+        "dir::../rtl/ALU_sistem.v",
+        "dir::../rtl/Add.v",
+        "dir::../rtl/Control.v",
+        "dir::../rtl/ImmGen.v",
+        "dir::../rtl/Mux.v",
+        "dir::../rtl/Mux3.v",
+        "dir::../rtl/PC_V2.v",
+        "dir::../rtl/PC_sistem.v",
+        "dir::../rtl/Registers.v",
+        "dir::../rtl/dmuxr.v",
+        "dir::../rtl/muxr.v",
+        "dir::../rtl/shift_left_1.v",
+        "dir::../rtl/singlereg64.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 60,
+    "FP_SIZING": "relative",
+    "FP_CORE_UTIL": 40
+}
